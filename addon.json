@@ -1,0 +1,19 @@
+{
+	"title": "Ultimate Optimization - Seamless FPS Boost",
+	"type": "tool",
+	"tags": [ "fun", "build" ],
+	"ignore": [
+		"*.md",
+		"*.ps1",
+		"*.py",
+		"*.txt",
+		"*.gma",
+		".*",
+		"LICENSE",
+		".claude/*",
+		"graphify-out/*",
+		"tools/*",
+		"workshop/*",
+		"lua/autorun/uopt_bench.lua"
+	]
+}

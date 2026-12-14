@@ -1,0 +1,11 @@
+# Only the addon itself is tracked: everything is ignored unless listed.
+*
+!*/
+!.gitignore
+!LICENSE
+!README.md
+!CREDITS.txt
+!addon.json
+!lua/**/*.lua
+# local benchmark script
+lua/autorun/uopt_bench.lua

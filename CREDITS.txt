@@ -1,0 +1,13 @@
+CREDITS
+=======
+
+Ultimate Optimization - Seamless FPS Boost
+  Copyright (C) 2026 cucusawdanny  https://github.com/cucusawdanny
+  Source:   https://github.com/cucusawdanny/gmod-upboptimize
+  Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3838766985
+  Licensed under the GNU General Public License, version 2 or (at your option) any later version.
+
+Garry's Mod
+  Facepunch Studios. This addon runs on Garry's Mod and uses its Lua API.
+
+This is an unofficial, free project, not affiliated with or endorsed by Facepunch or Valve.
